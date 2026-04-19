@@ -1,0 +1,11 @@
+{
+  "id": "TeamFin",
+  "name": "TeamFin",
+  "author": "Werifu",
+  "description": "Multiplayer team-finance mod: lend gold and share effects across co-op party members.",
+  "version": "v0.0.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": ["BaseLib"],
+  "affects_gameplay": true
+}

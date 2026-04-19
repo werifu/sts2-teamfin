@@ -1,0 +1,17 @@
+{
+  "TEAMFIN-NOTE_RELIC.title": "IOU",
+  "TEAMFIN-NOTE_RELIC.description": "Owe [gold]{name}[/gold] [gold]{amount}[/gold] Gold. Increases [gold]5%[/gold] each room (min 1, ceil). Force-settled at the next act.",
+  "TEAMFIN-NOTE_RELIC.flavor": "A signed promise. Ink runs red when overdue.",
+
+  "TEAMFIN-DEED_RELIC.title": "Promissory Note",
+  "TEAMFIN-DEED_RELIC.description": "[gold]{name}[/gold] owes you [gold]{amount}[/gold] Gold. Increases [gold]5%[/gold] each room (min 1, ceil). Force-settled at the next act.",
+  "TEAMFIN-DEED_RELIC.flavor": "Collect. With or without consent.",
+
+  "TEAMFIN-BLOOD_DEBT_RELIC.title": "Blood Debt",
+  "TEAMFIN-BLOOD_DEBT_RELIC.description": "At the start of each turn: per [gold]100[/gold] Gold owed to [gold]{name}[/gold], lose [red]1[/red] HP and they heal [green]1[/green] HP (min 1).",
+  "TEAMFIN-BLOOD_DEBT_RELIC.flavor": "Coin is cheap. Blood is not.",
+
+  "TEAMFIN-JOKER_MASK_RELIC.title": "Joker's Mask",
+  "TEAMFIN-JOKER_MASK_RELIC.description": "No effect.",
+  "TEAMFIN-JOKER_MASK_RELIC.flavor": "A reminder that you asked."
+}

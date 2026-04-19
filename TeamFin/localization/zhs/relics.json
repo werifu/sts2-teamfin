@@ -1,0 +1,17 @@
+{
+  "TEAMFIN-NOTE_RELIC.title": "欠条",
+  "TEAMFIN-NOTE_RELIC.description": "对 [gold]{name}[/gold] 负债 [gold]{amount}[/gold] 金币。每层增加 [gold]5%[/gold]（最小 1，向上取整）。下个阶段开始时强制清算。",
+  "TEAMFIN-NOTE_RELIC.flavor": "白纸黑字。过期则血红。",
+
+  "TEAMFIN-DEED_RELIC.title": "借据",
+  "TEAMFIN-DEED_RELIC.description": "[gold]{name}[/gold] 欠你 [gold]{amount}[/gold] 金币。每层增加 [gold]5%[/gold]（最小 1，向上取整）。下个阶段开始时强制清算。",
+  "TEAMFIN-DEED_RELIC.flavor": "该收的债，逃不掉。",
+
+  "TEAMFIN-BLOOD_DEBT_RELIC.title": "血偿",
+  "TEAMFIN-BLOOD_DEBT_RELIC.description": "每回合开始时：每欠 [gold]{name}[/gold] [gold]100[/gold] 金币，失去 [red]1[/red] 生命，对方恢复 [green]1[/green] 生命（最低 1）。",
+  "TEAMFIN-BLOOD_DEBT_RELIC.flavor": "金币便宜，血不是。",
+
+  "TEAMFIN-JOKER_MASK_RELIC.title": "小丑面具",
+  "TEAMFIN-JOKER_MASK_RELIC.description": "并没有什么用……",
+  "TEAMFIN-JOKER_MASK_RELIC.flavor": "它提醒你：你曾开口。"
+}
